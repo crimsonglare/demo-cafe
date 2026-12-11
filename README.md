@@ -1,4 +1,4 @@
-# The Usual. — V6
+# The Usual. — V7
 Fictional neighbourhood café, Hyderabad. No online ordering, checkout, payment, real restaurant or actual booking.
 
 ## Deploy on Vercel
@@ -11,5 +11,8 @@ Run `python3 -m http.server 8000` from this directory and open http://localhost:
 ## Demo functionality
 35 fictional dishes, unique photo references, dietary filters and search; dish details; responsive navigation and slideshow; calendar and capacity simulated in browser; create/reschedule/cancel local bookings; sample event and group enquiries; gallery and café guide. Use fictional names; localStorage stays on the browser and is not synced. The booking capacity is local-only, not a real reservation system. Menu recipes, allergens, prices, schedules, and hours are fictional. Replace with verified business information before commercial launch. No trademark clearance performed. The new fixed-vector café wordmark, light variant, café seal and favicon are bundled. Headings and body use Georgia and system sans-serif fonts. The gallery uses equal 4:3 image tiles with next/previous and keyboard navigation. Motion includes animated hero text, crossfades, scroll reveals, rotating seal, decorative coffee steam, menu and event interactions, and a pauseable marquee; reduced-motion preferences are respected. V5 browser storage keys are retained to preserve existing demo bookings.
 
+## Contact setup
+Set `cafeContact.phone` in `assets/js/contact.js` to a verified international-format phone number. The Call control opens a contact-unavailable dialog until configured; it never dials a made-up number. Public-facing marketing copy no longer contains demo labels. Submission screens accurately explain the local-only requests. Events list activity types rather than unverified dates.
+
 ## Verification
-Node syntax checks, static HTML references, offline build, and ZIP integrity passed. Direct Chromium navigation is blocked in this environment; an inline Chromium harness using the exact CSS and JS verified hero autoplay and manual controls, gallery sizing and navigation, menu search/details, reservation steps through review, and no horizontal overflow on menu, about, events and reservations pages at 320, 375, 768 and 1440px. Photo loading, live Vercel deployment, and actual reservation persistence were not verified. See TESTING.md.
+See TESTING.md for V7 checks.
